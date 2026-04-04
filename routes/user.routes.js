@@ -18,3 +18,5 @@ router.get("/",authorizeRoles("admin"),getUsers);
 
 //only admin can update user
 router.put("/:id",authorizeRoles("admin"),updateUser);
+
+export default router;

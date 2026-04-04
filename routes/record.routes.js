@@ -16,3 +16,5 @@ router.get("/",authorizeRoles("admin","analyst"),getRecord);
 
 //only admin can update record
 router.put("/:id",authorizeRoles("admin"),updateRecord);
+
+export default router;
