@@ -1,7 +1,7 @@
 import express from "express";
 
-import { deleteUser, updateUser, createUser, getUsers } from "../controller/user.controller";
-import { authorizeRoles } from "../middleware/auth.middleware";
+import { deleteUser, updateUser, createUser, getUsers } from "../controller/user.controller.js";
+import { authorizeRoles } from "../middleware/auth.middleware.js";
 
 const router=express.Router();
 

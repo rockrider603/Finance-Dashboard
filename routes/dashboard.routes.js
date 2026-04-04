@@ -1,7 +1,7 @@
 import express from "express";
 
-import { catergorySummary,totalExpenses,totalIncome } from "../controller/dashboard.controller";
-import { authorizeRoles } from "../middleware/auth.middleware";
+import { catergorySummary,totalExpenses,totalIncome } from "../controller/dashboard.controller.js";
+import { authorizeRoles } from "../middleware/auth.middleware.js";
 
 const router=express.Router();
 

@@ -1,4 +1,4 @@
-import Record from "/models/record.model.js";
+import Record from "../models/record.model.js";
 
 export const totalIncome = async (req, res) => {
     try {

@@ -1,4 +1,4 @@
-import User from "/models/user.model.js";
+import User from "../models/user.model.js";
 
 //creates a new user based on the name and the role he has provided
 export const createUser = async (req, res) => {
